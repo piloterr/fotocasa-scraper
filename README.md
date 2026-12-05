@@ -251,7 +251,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `price` | object |  |
 | `price.amount` | integer |  |
 | `price.currency` | string |  |
-| `price.price_drop` | object |  |
+| `price.price_drop` | null |  |
 | `price.price_per_m2` | integer |  |
 | `title` | string |  |
 | `agency` | object |  |
@@ -450,7 +450,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `listings[].id` | string |  |
 | `listings[].url` | string |  |
 | `listings[].city` | string |  |
-| `listings[].floor` | object |  |
+| `listings[].floor` | null |  |
 | `listings[].price` | integer |  |
 | `listings[].rooms` | integer |  |
 | `listings[].title` | string |  |
@@ -461,7 +461,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `listings[].bathrooms` | integer |  |
 | `listings[].longitude` | number |  |
 | `listings[].operation` | string |  |
-| `listings[].price_drop` | object |  |
+| `listings[].price_drop` | null |  |
 | `listings[].agency_name` | string |  |
 | `listings[].neighborhood` | string |  |
 
