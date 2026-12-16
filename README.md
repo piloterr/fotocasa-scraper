@@ -8,15 +8,15 @@
 
 The **Piloterr Fotocasa Scraper API** lets you extract public data from Fotocasa as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Fotocasa Property Ad API** — Get a full Fotocasa listing by URL: price, features, coordinates, energy certificate, images, and agency (browser rendering, 2 credits).
+- **Fotocasa Property Ad API** — Get a full Fotocasa listing by URL: price, features, coordinates, energy certificate, images, and agency (browser rendering, 200 credits).
 - **Fotocasa Property Search API** — Search Fotocasa listings by city or search URL.
 
 Use it for property price monitoring, market analytics, investment sourcing or rental yield models.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Fotocasa Property Ad API](#fotocasa-property-ad-api) | `/v2/fotocasa/ad` | 2 | Get a full Fotocasa listing by URL |
-| [Fotocasa Property Search API](#fotocasa-property-search-api) | `/v2/fotocasa/search` | 2 | Search Fotocasa listings by city or search URL. Returns prices, rooms, area, coordinates, and agency data via browser rendering (2 credits). |
+| [Fotocasa Property Ad API](#fotocasa-property-ad-api) | `/v2/fotocasa/ad` | 200 | Get a full Fotocasa listing by URL |
+| [Fotocasa Property Search API](#fotocasa-property-search-api) | `/v2/fotocasa/search` | 200 | Search Fotocasa listings by city or search URL. Returns prices, rooms, area, coordinates, and agency data via browser rendering (200 credits). |
 
 ## Table of contents
 
@@ -47,9 +47,9 @@ pip install requests        # Python
 
 ## Fotocasa Property Ad API
 
-Get a full Fotocasa listing by URL: price, features, coordinates, energy certificate, images, and agency (browser rendering, 2 credits).
+Get a full Fotocasa listing by URL: price, features, coordinates, energy certificate, images, and agency (browser rendering, 200 credits).
 
-`GET | POST https://api.piloterr.com/v2/fotocasa/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fotocasa/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -271,9 +271,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Fotocasa Property Search API
 
-Search Fotocasa listings by city or search URL. Returns prices, rooms, area, coordinates, and agency data via browser rendering (2 credits).
+Search Fotocasa listings by city or search URL. Returns prices, rooms, area, coordinates, and agency data via browser rendering (200 credits).
 
-`GET | POST https://api.piloterr.com/v2/fotocasa/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/fotocasa/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -507,7 +507,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/fotocasa/ad` **2**, `/v2/fotocasa/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/fotocasa/ad` **200**, `/v2/fotocasa/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Fotocasa API return?
 
